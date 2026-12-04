@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"5sec_key\startup_stm32f103xb.o"
+"5sec_key\main2.o"
+"5sec_key\main.o"
+"5sec_key\stm32f1xx_it.o"
+"5sec_key\stm32f1xx_hal_msp.o"
+"5sec_key\main3.o"
+"5sec_key\stm32f1xx_hal_gpio_ex.o"
+"5sec_key\stm32f1xx_hal.o"
+"5sec_key\stm32f1xx_hal_rcc.o"
+"5sec_key\stm32f1xx_hal_rcc_ex.o"
+"5sec_key\stm32f1xx_hal_gpio.o"
+"5sec_key\stm32f1xx_hal_dma.o"
+"5sec_key\stm32f1xx_hal_cortex.o"
+"5sec_key\stm32f1xx_hal_pwr.o"
+"5sec_key\stm32f1xx_hal_flash.o"
+"5sec_key\stm32f1xx_hal_flash_ex.o"
+"5sec_key\stm32f1xx_hal_exti.o"
+"5sec_key\system_stm32f1xx.o"
+--strict --scatter "5Sec_Key\5Sec_Key.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "5Sec_Key.map" -o 5Sec_Key\5Sec_Key.axf

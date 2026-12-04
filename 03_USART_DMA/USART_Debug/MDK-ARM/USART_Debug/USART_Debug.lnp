@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"usart_debug\startup_stm32f103xb.o"
+"usart_debug\main.o"
+"usart_debug\stm32f1xx_it.o"
+"usart_debug\stm32f1xx_hal_msp.o"
+"usart_debug\stm32f1xx_hal_gpio_ex.o"
+"usart_debug\stm32f1xx_hal_uart.o"
+"usart_debug\stm32f1xx_hal.o"
+"usart_debug\stm32f1xx_hal_rcc.o"
+"usart_debug\stm32f1xx_hal_rcc_ex.o"
+"usart_debug\stm32f1xx_hal_gpio.o"
+"usart_debug\stm32f1xx_hal_dma.o"
+"usart_debug\stm32f1xx_hal_cortex.o"
+"usart_debug\stm32f1xx_hal_pwr.o"
+"usart_debug\stm32f1xx_hal_flash.o"
+"usart_debug\stm32f1xx_hal_flash_ex.o"
+"usart_debug\stm32f1xx_hal_exti.o"
+"usart_debug\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "USART_Debug\USART_Debug.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "USART_Debug.map" -o USART_Debug\USART_Debug.axf
